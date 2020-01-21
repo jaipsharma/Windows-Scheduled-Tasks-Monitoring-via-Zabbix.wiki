@@ -1,4 +1,4 @@
-Windows Scheduled Tasks Monitoring via Zabbix
+![Zabbix Screen for Discovered Windows Scheduled Tasks](https://github.com/jaipsharma/Windows-Scheduled-Tasks-Monitoring-via-Zabbix/blob/master/2020-01-21_101951.jpg)Windows Scheduled Tasks Monitoring via Zabbix
 
 Steps are below -
 
